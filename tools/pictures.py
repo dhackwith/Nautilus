@@ -38,7 +38,7 @@ def picture(frame, name, edge, more=0):
 picture("NautilusWindow", "shell.png", 30)
 # the pointer on one of the chambers
 x, y, w, h = Drawing(lua, ROOT).rect(g.NautilusWindow)
-lua.execute("NautilusWindow.left, NautilusWindow.top = %f, %f; point(NautilusWindow, 196, -172)" % (x, y + h))
+lua.execute("NautilusWindow.left, NautilusWindow.top = %f, %f; point(NautilusWindow, 168, -132)" % (x, y + h))
 picture("NautilusWindow", "chamber.png", 30, 90)
 lua.execute("NautilusWindow.scripts.OnLeave(NautilusWindow)")
 lua.execute('SlashCmdList.NAUTILUS("shells"); advance(1)')
