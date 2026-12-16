@@ -6,7 +6,7 @@
 | Name | Nautilus |
 | Summary | One key for fishing, and a shell that grows a chamber with every catch. |
 | Logo | `docs/icon.png` |
-| Main category | Professions |
+| Main category | Professions > Fishing |
 | License | MIT |
 | Source | https://github.com/dhackwith/Nautilus |
 | Issues | https://github.com/dhackwith/Nautilus/issues |
@@ -50,7 +50,7 @@ Each action takes a press of yours. No key is bound until you choose one: click 
 - A reel clicks softly while your line is out.
 - The Cooked panel works out what the catch is worth cooked, from your own recipes.
 
-Each of these can be turned off. Right-click the shell for the menu, or type `/nautilus help`.
+The gear and the sounds can be turned off. Right-click the shell for the menu, or type `/nautilus help`.
 
 Prices come from Auctionator if you have it, otherwise from the vendor.
 
