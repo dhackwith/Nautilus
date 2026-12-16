@@ -1,0 +1,15 @@
+## Interface: 16001
+## Title: Nautilus
+## Notes: One key for fishing, and a shell that grows a chamber with every catch.
+## OptionalDeps: Auctionator, ForeverArmoury, ForeverArmouryFishing
+## Author: dhackwith
+## Version: @project-version@
+## SavedVariables: NautilusDB
+## IconTexture: Interface\AddOns\Nautilus\Textures\icon
+## X-Category: Professions
+## X-License: MIT
+
+Art.lua
+Shell.lua
+Engine.lua
+Window.lua
