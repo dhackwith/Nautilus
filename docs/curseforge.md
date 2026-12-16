@@ -1,20 +1,59 @@
-One key for fishing, and a shell that grows a chamber with every catch.
+# The CurseForge page
 
-**The shell.** Each catch adds a chamber in the colour of the fish. One that got away leaves a hollow chamber. Point at any chamber to see what it was and what it is worth. The thread round the shell is your lure: it shortens as the lure wears off and turns red in its last minute. Under the shell: what the catch is worth, gold an hour and the time.
+| Field | |
+|---|---|
+| Game | World of Warcraft |
+| Name | Nautilus |
+| Summary | One key for fishing, and a shell that grows a chamber with every catch. |
+| Logo | `docs/icon.png` |
+| Main category | Professions |
+| License | MIT |
+| Source | https://github.com/dhackwith/Nautilus |
+| Issues | https://github.com/dhackwith/Nautilus/issues |
+| File | `release/Nautilus-1.0.0.zip`, Release, game version 1.60.1 (Forever), changelog "First release." |
+| Optional dependency | Auctionator |
 
-**One key.** With a fishing pole on, each press does the next thing: puts a lure on, eats fishing food, casts, or pulls the line in. Every action is a press of yours. No key is bound until you choose one: click the shell, then press the key. In a fight the key is yours again.
+Gallery, with these captions (they are drawn from the addon's code, not taken in the game; replace them with screenshots):
 
-**Your shells.** Every day you fish leaves its shell on a shelf, with the place and what it earned.
+- `docs/shell.png`: A session's catch, with the line out. Rendered from the addon with sample catches.
+- `docs/chamber.png`: Point at a chamber to see what it was. Rendered from the addon with sample catches.
+- `docs/shells.png`: A shell for each day you fished. Rendered from the addon with sample catches.
 
-**Also**
-- Puts your fishing gear on with the pole, and your own back after.
-- Makes the splash easy to hear: other sounds go quiet while the pole is on, and come back after.
-- A soft reel sound while your line is out.
-- What your catch would be worth cooked, with your own recipes.
-- A small version of the shell.
+## Description
 
-Prices come from Auctionator when you have it, otherwise from the vendor.
+Nautilus does your fishing on one key and draws the session as a nautilus shell. Every catch adds a chamber.
 
-Right-click the shell for everything, or type /nautilus help.
+### One key
 
-For World of Warcraft: Forever.
+With a fishing pole on, each press does the next thing:
+
+1. Pulls the line in, if it is out
+2. Puts a lure on the pole
+3. Eats fishing food
+4. Casts
+
+Each action takes a press of yours. No key is bound until you choose one: click the shell, then press the key. In a fight the key goes back to what it was.
+
+### The shell
+
+- Each kind of fish has its colour. One that got away leaves a dark chamber.
+- Point at a chamber to see what it was and what it is worth.
+- The thread round the shell is your lure. It shortens as the lure wears off and turns red in the last minute.
+- Under it: what the catch is worth, gold an hour, and the time.
+- Every day you fish leaves its shell on a shelf, with the place and what it earned.
+- Mini is the same shell, smaller.
+
+### While you fish
+
+- Your fishing gear goes on with the pole, and your own comes back when it goes off.
+- Other sounds go quiet so you hear the splash, and come back after.
+- A reel clicks softly while your line is out.
+- The Cooked panel works out what the catch is worth cooked, from your own recipes.
+
+Each of these can be turned off. Right-click the shell for the menu, or type `/nautilus help`.
+
+Prices come from Auctionator if you have it, otherwise from the vendor.
+
+Made for World of Warcraft: Forever.
+
+[Source and issues on GitHub](https://github.com/dhackwith/Nautilus)

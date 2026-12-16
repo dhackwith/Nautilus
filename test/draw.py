@@ -139,7 +139,7 @@ class Drawing:
         hh, ww = out.shape[:2]
         whole, GX, GY = (out,) + tuple(np.meshgrid((np.arange(ww) + 0.5) / scale + bx, by + bh - (np.arange(hh) + 0.5) / scale))
         order = []
-        top = self.g.NautilusMenu
+        top = [self.key(f) for f in (self.g.NautilusMenu, self.g.NautilusTip) if f is not None]     # over everything
         for i, o in enumerate(self.kids):
             if self.raw(o, "kind") in ("texture", "line", "text") and self.raw(o, "parent") is not None:
                 a = self.visible(o)
@@ -147,7 +147,7 @@ class Drawing:
                     continue
                 up, menu = self.raw(o, "parent"), False
                 while up is not None:
-                    if top is not None and self.key(up) == self.key(top):
+                    if self.key(up) in top:
                         menu = True
                     up = self.raw(up, "parent")
                 order.append(((menu, self.depth(o), self.id[self.key(self.raw(o, "parent"))] if self.depth(o) > 2 else 0, LAYERS[self.raw(o, "layer")], self.raw(o, "sub") or 0, i), o, a))

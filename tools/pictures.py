@@ -1,4 +1,4 @@
-"""Draws docs/shell.png and docs/shells.png from the addon's own code, with a made-up week of fishing in the test game.
+"""Draws docs/shell.png, chamber.png and shells.png from the addon's own code, with a made-up week of fishing in the test game.
 
     python tools/pictures.py [a folder of the game's icons as .jpg]"""
 import os
@@ -30,11 +30,16 @@ g = lua.globals()
 deep = (0.10, 0.26, 0.31)
 
 
-def picture(frame, name, edge):
+def picture(frame, name, edge, more=0):
     x, y, w, h = Drawing(lua, ROOT).rect(g[frame])
-    draw(lua, os.path.join(ROOT, "docs", name), ROOT, (x - edge, y - 14, w + 2 * edge, h + 28), 2, deep)
+    draw(lua, os.path.join(ROOT, "docs", name), ROOT, (x - edge, y - 14, w + 2 * edge + more, h + 28), 2, deep)
 
 
 picture("NautilusWindow", "shell.png", 30)
+# the pointer on one of the chambers
+x, y, w, h = Drawing(lua, ROOT).rect(g.NautilusWindow)
+lua.execute("NautilusWindow.left, NautilusWindow.top = %f, %f; point(NautilusWindow, 196, -172)" % (x, y + h))
+picture("NautilusWindow", "chamber.png", 30, 90)
+lua.execute("NautilusWindow.scripts.OnLeave(NautilusWindow)")
 lua.execute('SlashCmdList.NAUTILUS("shells"); advance(1)')
 picture("NautilusSide", "shells.png", 14)
